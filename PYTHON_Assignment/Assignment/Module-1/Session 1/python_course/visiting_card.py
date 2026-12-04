@@ -1,0 +1,8 @@
+print("===================================")
+print("       SMART LEARNING       ")
+print("===================================")
+print("Owner       : Krish Patel")
+print("Subject     : Python, PHP, .Net")
+print("City        : Rajkot")
+print("Phone       : 90000 12345")
+print("===================================")

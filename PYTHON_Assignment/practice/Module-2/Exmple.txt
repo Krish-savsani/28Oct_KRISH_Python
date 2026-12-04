@@ -1,0 +1,11 @@
+#List(array)
+id=[2,3,4]
+
+#Tuple
+id=(1,2,3,4,5)
+
+#Set
+data={a,b,c,d}
+
+#Dict
+stdata={'id':3,'name':'krish','sub':'python'}
