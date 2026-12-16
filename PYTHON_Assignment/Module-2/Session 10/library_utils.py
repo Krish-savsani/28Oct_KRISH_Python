@@ -1,0 +1,10 @@
+def days_late(issue_day, return_day):
+    total_days=return_day-issue_day
+
+    if total_days > 14:
+        return total_days - 14
+    else:
+        return 0
+
+def fine_amount(late_days, per_day=2):
+    return late_days * per_day
